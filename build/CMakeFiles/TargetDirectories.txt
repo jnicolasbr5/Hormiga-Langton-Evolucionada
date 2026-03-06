@@ -1,0 +1,3 @@
+/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles/langton3.dir
+/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles/edit_cache.dir
+/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles/rebuild_cache.dir
