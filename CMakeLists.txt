@@ -21,6 +21,9 @@ set(SOURCES
     src/ant_c_idid.cpp
     src/ant_h_ddii.cpp
     src/ant_h_idid.cpp
+    src/tape_periodic.cpp
+    src/tape_reflective.cpp
+    src/tape_sliding.cpp
 )
 
 # Create executable

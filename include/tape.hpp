@@ -29,7 +29,7 @@ class Tape {
 		void modificar_celda(unsigned i, unsigned j);
 
 		// Comprobar posicion
-		bool posicion_correcta(int i, int j);
+		virtual bool posicion_correcta(Ant *hormiga);
 
 		// Visualizacion
 		void mostrar_cinta(const std::vector<Ant*>& hormigas);

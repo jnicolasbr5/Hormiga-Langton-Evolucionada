@@ -321,6 +321,78 @@ src/tape.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape.cpp.s
 .PHONY : src/tape.cpp.s
 
+src/tape_periodic.o: src/tape_periodic.cpp.o
+.PHONY : src/tape_periodic.o
+
+# target to build an object file
+src/tape_periodic.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_periodic.cpp.o
+.PHONY : src/tape_periodic.cpp.o
+
+src/tape_periodic.i: src/tape_periodic.cpp.i
+.PHONY : src/tape_periodic.i
+
+# target to preprocess a source file
+src/tape_periodic.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_periodic.cpp.i
+.PHONY : src/tape_periodic.cpp.i
+
+src/tape_periodic.s: src/tape_periodic.cpp.s
+.PHONY : src/tape_periodic.s
+
+# target to generate assembly for a file
+src/tape_periodic.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_periodic.cpp.s
+.PHONY : src/tape_periodic.cpp.s
+
+src/tape_reflective.o: src/tape_reflective.cpp.o
+.PHONY : src/tape_reflective.o
+
+# target to build an object file
+src/tape_reflective.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_reflective.cpp.o
+.PHONY : src/tape_reflective.cpp.o
+
+src/tape_reflective.i: src/tape_reflective.cpp.i
+.PHONY : src/tape_reflective.i
+
+# target to preprocess a source file
+src/tape_reflective.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_reflective.cpp.i
+.PHONY : src/tape_reflective.cpp.i
+
+src/tape_reflective.s: src/tape_reflective.cpp.s
+.PHONY : src/tape_reflective.s
+
+# target to generate assembly for a file
+src/tape_reflective.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_reflective.cpp.s
+.PHONY : src/tape_reflective.cpp.s
+
+src/tape_sliding.o: src/tape_sliding.cpp.o
+.PHONY : src/tape_sliding.o
+
+# target to build an object file
+src/tape_sliding.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_sliding.cpp.o
+.PHONY : src/tape_sliding.cpp.o
+
+src/tape_sliding.i: src/tape_sliding.cpp.i
+.PHONY : src/tape_sliding.i
+
+# target to preprocess a source file
+src/tape_sliding.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_sliding.cpp.i
+.PHONY : src/tape_sliding.cpp.i
+
+src/tape_sliding.s: src/tape_sliding.cpp.s
+.PHONY : src/tape_sliding.s
+
+# target to generate assembly for a file
+src/tape_sliding.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/tape_sliding.cpp.s
+.PHONY : src/tape_sliding.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -354,6 +426,15 @@ help:
 	@echo "... src/tape.o"
 	@echo "... src/tape.i"
 	@echo "... src/tape.s"
+	@echo "... src/tape_periodic.o"
+	@echo "... src/tape_periodic.i"
+	@echo "... src/tape_periodic.s"
+	@echo "... src/tape_reflective.o"
+	@echo "... src/tape_reflective.i"
+	@echo "... src/tape_reflective.s"
+	@echo "... src/tape_sliding.o"
+	@echo "... src/tape_sliding.i"
+	@echo "... src/tape_sliding.s"
 .PHONY : help
 
 

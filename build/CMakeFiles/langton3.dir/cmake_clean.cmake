@@ -15,6 +15,12 @@ file(REMOVE_RECURSE
   "CMakeFiles/langton3.dir/src/simulator.cpp.o.d"
   "CMakeFiles/langton3.dir/src/tape.cpp.o"
   "CMakeFiles/langton3.dir/src/tape.cpp.o.d"
+  "CMakeFiles/langton3.dir/src/tape_periodic.cpp.o"
+  "CMakeFiles/langton3.dir/src/tape_periodic.cpp.o.d"
+  "CMakeFiles/langton3.dir/src/tape_reflective.cpp.o"
+  "CMakeFiles/langton3.dir/src/tape_reflective.cpp.o.d"
+  "CMakeFiles/langton3.dir/src/tape_sliding.cpp.o"
+  "CMakeFiles/langton3.dir/src/tape_sliding.cpp.o.d"
   "langton3"
   "langton3.pdb"
 )

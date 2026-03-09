@@ -11,5 +11,5 @@ class Ant_H_DDII: public Ant {
 		
 		// PRACTICA 3
 		void aumentar_vida(Colours color) override;
-
+	
 };

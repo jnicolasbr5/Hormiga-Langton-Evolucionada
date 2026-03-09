@@ -26,8 +26,11 @@ void Tape::modificar_celda(unsigned i, unsigned j) {
 	}
 }
 
-bool Tape::posicion_correcta(int i, int j) {
-	if ((i < size_ && i >= 0) && (j < col_ && j >= 0)) {
+bool Tape::posicion_correcta(Ant *ant) {
+	// Comienza en una celda con una posicion
+	Coordenada posicion = ant->get_posicion();
+	
+	if ((posicion.x < size_ && posicion.x >= 0) && (posicion.y < col_ && posicion.y >= 0)) {
 		return true;
 	}
 	return false;

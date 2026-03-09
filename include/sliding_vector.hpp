@@ -4,6 +4,9 @@ template <typename T>
 class SlidingVector {
   private: 
     std::vector<T> vec_;
+    int index_min_;
+    int index_max_;
+    unsigned capacity_;
 
   public:
   SlidingVector(int i, int j);
@@ -14,5 +17,5 @@ class SlidingVector {
 
 
   // Sobrecarga
-  T operator[]();
+  T& operator[](int index);
 };

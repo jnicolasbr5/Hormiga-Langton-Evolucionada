@@ -181,6 +181,48 @@ CMakeFiles/langton3.dir/src/ant_h_idid.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/langton3.dir/src/ant_h_idid.cpp.s"
 	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/usuario/Ayeda/p3_entregable/practica3/src/ant_h_idid.cpp -o CMakeFiles/langton3.dir/src/ant_h_idid.cpp.s
 
+CMakeFiles/langton3.dir/src/tape_periodic.cpp.o: CMakeFiles/langton3.dir/flags.make
+CMakeFiles/langton3.dir/src/tape_periodic.cpp.o: /home/usuario/Ayeda/p3_entregable/practica3/src/tape_periodic.cpp
+CMakeFiles/langton3.dir/src/tape_periodic.cpp.o: CMakeFiles/langton3.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/langton3.dir/src/tape_periodic.cpp.o"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/langton3.dir/src/tape_periodic.cpp.o -MF CMakeFiles/langton3.dir/src/tape_periodic.cpp.o.d -o CMakeFiles/langton3.dir/src/tape_periodic.cpp.o -c /home/usuario/Ayeda/p3_entregable/practica3/src/tape_periodic.cpp
+
+CMakeFiles/langton3.dir/src/tape_periodic.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/langton3.dir/src/tape_periodic.cpp.i"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/usuario/Ayeda/p3_entregable/practica3/src/tape_periodic.cpp > CMakeFiles/langton3.dir/src/tape_periodic.cpp.i
+
+CMakeFiles/langton3.dir/src/tape_periodic.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/langton3.dir/src/tape_periodic.cpp.s"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/usuario/Ayeda/p3_entregable/practica3/src/tape_periodic.cpp -o CMakeFiles/langton3.dir/src/tape_periodic.cpp.s
+
+CMakeFiles/langton3.dir/src/tape_reflective.cpp.o: CMakeFiles/langton3.dir/flags.make
+CMakeFiles/langton3.dir/src/tape_reflective.cpp.o: /home/usuario/Ayeda/p3_entregable/practica3/src/tape_reflective.cpp
+CMakeFiles/langton3.dir/src/tape_reflective.cpp.o: CMakeFiles/langton3.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/langton3.dir/src/tape_reflective.cpp.o"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/langton3.dir/src/tape_reflective.cpp.o -MF CMakeFiles/langton3.dir/src/tape_reflective.cpp.o.d -o CMakeFiles/langton3.dir/src/tape_reflective.cpp.o -c /home/usuario/Ayeda/p3_entregable/practica3/src/tape_reflective.cpp
+
+CMakeFiles/langton3.dir/src/tape_reflective.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/langton3.dir/src/tape_reflective.cpp.i"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/usuario/Ayeda/p3_entregable/practica3/src/tape_reflective.cpp > CMakeFiles/langton3.dir/src/tape_reflective.cpp.i
+
+CMakeFiles/langton3.dir/src/tape_reflective.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/langton3.dir/src/tape_reflective.cpp.s"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/usuario/Ayeda/p3_entregable/practica3/src/tape_reflective.cpp -o CMakeFiles/langton3.dir/src/tape_reflective.cpp.s
+
+CMakeFiles/langton3.dir/src/tape_sliding.cpp.o: CMakeFiles/langton3.dir/flags.make
+CMakeFiles/langton3.dir/src/tape_sliding.cpp.o: /home/usuario/Ayeda/p3_entregable/practica3/src/tape_sliding.cpp
+CMakeFiles/langton3.dir/src/tape_sliding.cpp.o: CMakeFiles/langton3.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/langton3.dir/src/tape_sliding.cpp.o"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/langton3.dir/src/tape_sliding.cpp.o -MF CMakeFiles/langton3.dir/src/tape_sliding.cpp.o.d -o CMakeFiles/langton3.dir/src/tape_sliding.cpp.o -c /home/usuario/Ayeda/p3_entregable/practica3/src/tape_sliding.cpp
+
+CMakeFiles/langton3.dir/src/tape_sliding.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/langton3.dir/src/tape_sliding.cpp.i"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/usuario/Ayeda/p3_entregable/practica3/src/tape_sliding.cpp > CMakeFiles/langton3.dir/src/tape_sliding.cpp.i
+
+CMakeFiles/langton3.dir/src/tape_sliding.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/langton3.dir/src/tape_sliding.cpp.s"
+	/usr/bin/g++-14 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/usuario/Ayeda/p3_entregable/practica3/src/tape_sliding.cpp -o CMakeFiles/langton3.dir/src/tape_sliding.cpp.s
+
 # Object files for target langton3
 langton3_OBJECTS = \
 "CMakeFiles/langton3.dir/src/main.cpp.o" \
@@ -190,7 +232,10 @@ langton3_OBJECTS = \
 "CMakeFiles/langton3.dir/src/ant_c_ddii.cpp.o" \
 "CMakeFiles/langton3.dir/src/ant_c_idid.cpp.o" \
 "CMakeFiles/langton3.dir/src/ant_h_ddii.cpp.o" \
-"CMakeFiles/langton3.dir/src/ant_h_idid.cpp.o"
+"CMakeFiles/langton3.dir/src/ant_h_idid.cpp.o" \
+"CMakeFiles/langton3.dir/src/tape_periodic.cpp.o" \
+"CMakeFiles/langton3.dir/src/tape_reflective.cpp.o" \
+"CMakeFiles/langton3.dir/src/tape_sliding.cpp.o"
 
 # External object files for target langton3
 langton3_EXTERNAL_OBJECTS =
@@ -203,9 +248,12 @@ langton3: CMakeFiles/langton3.dir/src/ant_c_ddii.cpp.o
 langton3: CMakeFiles/langton3.dir/src/ant_c_idid.cpp.o
 langton3: CMakeFiles/langton3.dir/src/ant_h_ddii.cpp.o
 langton3: CMakeFiles/langton3.dir/src/ant_h_idid.cpp.o
+langton3: CMakeFiles/langton3.dir/src/tape_periodic.cpp.o
+langton3: CMakeFiles/langton3.dir/src/tape_reflective.cpp.o
+langton3: CMakeFiles/langton3.dir/src/tape_sliding.cpp.o
 langton3: CMakeFiles/langton3.dir/build.make
 langton3: CMakeFiles/langton3.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable langton3"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/usuario/Ayeda/p3_entregable/practica3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable langton3"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/langton3.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

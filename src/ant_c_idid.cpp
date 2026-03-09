@@ -21,7 +21,7 @@ void Ant_C_IDID::elegir_giro(Colours color) {
 
 // PRACTICA 3
 Ant_C_IDID::Ant_C_IDID(Coordenada coordenada, Orientation orientacion) :
-	Ant(coordenada, orientacion), voracity_(3) {}
+	Ant(coordenada, orientacion), voracity_(0.3) {}
 
 
 void Ant_C_IDID::avanzar() {

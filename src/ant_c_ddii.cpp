@@ -22,7 +22,7 @@ void Ant_C_DDII::elegir_giro(Colours color) {
 
 // PRACTICA 3
 Ant_C_DDII::Ant_C_DDII(Coordenada coordenada, Orientation orientacion)
-	  : Ant(coordenada, orientacion), voracity_(3) {}
+	  : Ant(coordenada, orientacion), voracity_(0.3) {}
 
 
 void Ant_C_DDII::avanzar() {

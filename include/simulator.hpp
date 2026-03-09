@@ -7,11 +7,8 @@
 
 
 struct Fichero {
-	unsigned cinta_size;
-	unsigned cinta_col;
-	unsigned num_colores;
+	Tape *cinta;
 	std::vector<Ant*> vec_hormiga;
-	cinta_colores cinta_entrada;
 };
 
 Fichero leerFichero(std::ifstream& datos);
@@ -19,22 +16,31 @@ Fichero leerFichero(std::ifstream& datos);
 class Simulator {
 
 	public:
-	// Constructor
+		// Constructor
 		Simulator(const Fichero& datos);
 	
-	// Destructor
+		// Destructor
 		~Simulator();
 
 		// Getters
-		const Tape& get_tape() const {return cinta_;}
+		const Tape* get_tape() const {return cinta_;}
 		const std::vector<Ant*>& get_hormigas() const { return hormigas_; }
 
 		// Simulación
 		void run();
 		void guardar_estado();
 
+		// P3
+		void visualizacion();
+		bool posiciones_correctas();
+		void movimiento();
+		void interaccion();
+		void actualizar_vida();
+		void comprobar_vida();
+		bool comparten_celda();
+
 	private: 
-		Tape cinta_;
+		Tape *cinta_;
 		std::vector<Ant*> hormigas_;
 		unsigned count_;
 };

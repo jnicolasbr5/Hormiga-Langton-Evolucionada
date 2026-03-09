@@ -109,41 +109,24 @@ void Ant::decrementar_vida() {
 	return;
 }
 
-bool Ant::esta_vivo() {
-	if (lifetime_ > 0) return true;
-	return false;
-}
-
- /*
-std::ostream& operator<<(std::ostream& os, const Ant& hormiga) {
-	os << "-----VISUALIZACIÓN HORMIGA-----" << std::endl;
-	for (unsigned i = 0; i < hormiga.get_size_cinta(); i++) {
-		os << "|";
-		for (unsigned j = 0; j < hormiga.get_col(); j++) {
-			switch (hormiga.get_valor(i, j)) {
-			case 0:
-				os << "<";
-				break;
-			case 1:
-				os << ">";
-				break;
-			case 2:
-				os << "^";
-				break;
-			case 3:
-				os << "v";
-				break;
-			case 4:
-				os << " ";
-				break;
-			default:
-				break;
-			}
-			os << " ";
-		}
-		os << "|";
-		os << std::endl;
+void Ant::orientacion_opuesta() {
+	std::println("Hormiga {} hace giro opuesto.", get_tipo());
+	switch (orientacion_) {
+		case Orientation::abajo:
+			orientacion_ = Orientation::arriba;
+			std::println("Giro de abajo a arriba");
+			break;
+		case Orientation::izquierda:
+			orientacion_ = Orientation::derecha;
+			std::println("Giro de izquierda a derecha");
+			break;
+		case Orientation::derecha:
+			orientacion_ = Orientation::izquierda;
+			std::println("Giro de derecha a izquierda");
+			break;
+		case Orientation::arriba:
+			orientacion_ = Orientation::abajo;
+			std::println("Giro de izquierda a abajo");
+			break;
 	}
-	return os;
 }
-*/

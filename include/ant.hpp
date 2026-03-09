@@ -30,7 +30,7 @@ class Ant {
 		// Setters y getters
 		Coordenada get_posicion() const {return posicion_;}
 		Orientation get_orientacion() const { return orientacion_; }
-
+		void set_posicion(Coordenada pos) {posicion_ = pos;}
 		char get_char_mov();
 		
 
@@ -44,11 +44,12 @@ class Ant {
 		virtual std::string get_tipo() {return "";}
 
 		// Práctica 3
+		void orientacion_opuesta();
 		void decrementar_vida();
 		virtual void aumentar_vida(Colours color) {}
-		virtual int get_voracity() {return 0;}
+		virtual float get_voracity() {return 0.0;}
 		int get_lifetime() {return lifetime_;}
-		bool esta_vivo();
+		void set_lifetime(float num) {lifetime_ = num;}
 
 	protected:
 		Coordenada posicion_;

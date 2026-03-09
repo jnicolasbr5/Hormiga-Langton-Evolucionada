@@ -3,10 +3,8 @@
 #include "tape.hpp"
 
 class TapePeriodic: public Tape {
-  private:
-
-
-
   public:
+    using Tape::Tape;
 
+    bool posicion_correcta(Ant *ant) override;
 };

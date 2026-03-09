@@ -11,9 +11,9 @@ class Ant_C_DDII: public Ant {
 
 		// PRACTICA 3
 		Ant_C_DDII(Coordenada coordenada, Orientation orientacion);
-		int get_voracity() override {return voracity_;}
+		float get_voracity() override {return voracity_;}
 		void avanzar() override;
 	
 	private:
-		int voracity_;
+		float voracity_;
 };
