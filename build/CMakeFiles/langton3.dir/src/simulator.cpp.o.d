@@ -199,4 +199,6 @@ CMakeFiles/langton3.dir/src/simulator.cpp.o: \
  /home/usuario/Ayeda/p3_entregable/practica3/include/ant_h_idid.hpp \
  /home/usuario/Ayeda/p3_entregable/practica3/include/tape_periodic.hpp \
  /home/usuario/Ayeda/p3_entregable/practica3/include/tape_reflective.hpp \
- /home/usuario/Ayeda/p3_entregable/practica3/include/tape_sliding.hpp
+ /home/usuario/Ayeda/p3_entregable/practica3/include/tape_sliding.hpp \
+ /home/usuario/Ayeda/p3_entregable/practica3/include/sliding_vector.hpp \
+ /home/usuario/Ayeda/p3_entregable/practica3/include/svexception.hpp

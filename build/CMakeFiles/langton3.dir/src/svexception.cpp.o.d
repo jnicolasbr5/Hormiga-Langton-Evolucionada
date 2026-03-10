@@ -1,9 +1,7 @@
-CMakeFiles/langton2.dir/src/ant_c_ddii.cpp.o: \
- /home/usuario/Ayeda/p3_entregable/practica3/src/ant_c_ddii.cpp \
- /usr/include/stdc-predef.h \
- /home/usuario/Ayeda/p3_entregable/practica3/include/ant_c_ddii.hpp \
- /home/usuario/Ayeda/p3_entregable/practica3/include/ant.hpp \
- /usr/include/c++/14/iostream /usr/include/c++/14/bits/requires_hosted.h \
+CMakeFiles/langton3.dir/src/svexception.cpp.o: \
+ /home/usuario/Ayeda/p3_entregable/practica3/src/svexception.cpp \
+ /usr/include/stdc-predef.h /usr/include/c++/14/iostream \
+ /usr/include/c++/14/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/14/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/14/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -178,10 +176,5 @@ CMakeFiles/langton2.dir/src/ant_c_ddii.cpp.o: \
  /usr/include/c++/14/bits/stl_tempbuf.h \
  /usr/include/c++/14/bits/unicode-data.h \
  /usr/include/c++/14/bits/ostream.tcc /usr/include/c++/14/istream \
- /usr/include/c++/14/bits/istream.tcc /usr/include/c++/14/print \
- /usr/include/c++/14/vector /usr/include/c++/14/bits/stl_uninitialized.h \
- /usr/include/c++/14/bits/stl_vector.h \
- /usr/include/c++/14/bits/stl_bvector.h \
- /usr/include/c++/14/bits/vector.tcc \
- /home/usuario/Ayeda/p3_entregable/practica3/include/tape.hpp \
- /home/usuario/Ayeda/p3_entregable/practica3/include/colours.hpp
+ /usr/include/c++/14/bits/istream.tcc \
+ /home/usuario/Ayeda/p3_entregable/practica3/include/svexception.hpp

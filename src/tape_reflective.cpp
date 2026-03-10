@@ -29,7 +29,6 @@ bool TapeReflective::posicion_correcta(Ant *ant) {
 		ant->set_posicion(posicion);
 		std::println("Hormiga reaparece en ({}, {})", posicion.x, posicion.y);
 	}
-	return true;
 
 	return true;
 }

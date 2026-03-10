@@ -13,6 +13,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/langton3.dir/src/main.cpp.o.d"
   "CMakeFiles/langton3.dir/src/simulator.cpp.o"
   "CMakeFiles/langton3.dir/src/simulator.cpp.o.d"
+  "CMakeFiles/langton3.dir/src/svexception.cpp.o"
+  "CMakeFiles/langton3.dir/src/svexception.cpp.o.d"
   "CMakeFiles/langton3.dir/src/tape.cpp.o"
   "CMakeFiles/langton3.dir/src/tape.cpp.o.d"
   "CMakeFiles/langton3.dir/src/tape_periodic.cpp.o"

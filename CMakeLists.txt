@@ -24,6 +24,8 @@ set(SOURCES
     src/tape_periodic.cpp
     src/tape_reflective.cpp
     src/tape_sliding.cpp
+    include/sliding_vector.hpp
+    src/svexception.cpp
 )
 
 # Create executable

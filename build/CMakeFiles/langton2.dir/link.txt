@@ -1,1 +1,0 @@
-/usr/bin/g++-14 CMakeFiles/langton2.dir/src/main.cpp.o CMakeFiles/langton2.dir/src/tape.cpp.o CMakeFiles/langton2.dir/src/simulator.cpp.o CMakeFiles/langton2.dir/src/ant.cpp.o CMakeFiles/langton2.dir/src/ant_c_ddii.cpp.o CMakeFiles/langton2.dir/src/ant_c_idid.cpp.o CMakeFiles/langton2.dir/src/ant_h_ddii.cpp.o CMakeFiles/langton2.dir/src/ant_h_idid.cpp.o -o langton2 

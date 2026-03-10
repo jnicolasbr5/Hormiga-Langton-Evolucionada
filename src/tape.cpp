@@ -1,15 +1,15 @@
 #include "colors.h"
 #include "tape.hpp"
 
-Tape::Tape(unsigned size, unsigned col, unsigned colors, cinta_colores celdas) 
+Tape::Tape(int size, int col, unsigned colors, cinta_colores celdas) 
 					: size_(size), col_(col), num_colors_(colors), cinta_(celdas) {}
 
 
-Colours Tape::consultar_celda(unsigned i, unsigned j) const {
+Colours Tape::consultar_celda(int i, int j) const {
 	return cinta_[i][j];
 }
 
-void Tape::modificar_celda(unsigned i, unsigned j) {
+void Tape::modificar_celda(int i, int j) {
 	switch (consultar_celda(i, j)) {
 		case Colours::Blanco: // Blanco -> Negro
 			cinta_[i][j] = Colours::Negro;

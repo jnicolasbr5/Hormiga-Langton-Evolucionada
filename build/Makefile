@@ -297,6 +297,30 @@ src/simulator.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/simulator.cpp.s
 .PHONY : src/simulator.cpp.s
 
+src/svexception.o: src/svexception.cpp.o
+.PHONY : src/svexception.o
+
+# target to build an object file
+src/svexception.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/svexception.cpp.o
+.PHONY : src/svexception.cpp.o
+
+src/svexception.i: src/svexception.cpp.i
+.PHONY : src/svexception.i
+
+# target to preprocess a source file
+src/svexception.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/svexception.cpp.i
+.PHONY : src/svexception.cpp.i
+
+src/svexception.s: src/svexception.cpp.s
+.PHONY : src/svexception.s
+
+# target to generate assembly for a file
+src/svexception.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/langton3.dir/build.make CMakeFiles/langton3.dir/src/svexception.cpp.s
+.PHONY : src/svexception.cpp.s
+
 src/tape.o: src/tape.cpp.o
 .PHONY : src/tape.o
 
@@ -423,6 +447,9 @@ help:
 	@echo "... src/simulator.o"
 	@echo "... src/simulator.i"
 	@echo "... src/simulator.s"
+	@echo "... src/svexception.o"
+	@echo "... src/svexception.i"
+	@echo "... src/svexception.s"
 	@echo "... src/tape.o"
 	@echo "... src/tape.i"
 	@echo "... src/tape.s"

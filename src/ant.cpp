@@ -1,7 +1,7 @@
 #include "ant.hpp"
 
 Ant::Ant(Coordenada coordenada, Orientation orientacion) 
-				: orientacion_(orientacion), posicion_(coordenada), lifetime_(3) {}
+				: orientacion_(orientacion), posicion_(coordenada), lifetime_(10) {}
 
 
 char Ant::get_char_mov() {
@@ -110,7 +110,7 @@ void Ant::decrementar_vida() {
 }
 
 void Ant::orientacion_opuesta() {
-	std::println("Hormiga {} hace giro opuesto.", get_tipo());
+	std::print("Hormiga {}: ", get_tipo());
 	switch (orientacion_) {
 		case Orientation::abajo:
 			orientacion_ = Orientation::arriba;
